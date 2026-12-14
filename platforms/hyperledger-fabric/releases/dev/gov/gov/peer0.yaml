@@ -24,7 +24,7 @@ spec:
         provider: aws
         cloudNativeServices: false
       vault:
-        type: hashicorp
+        type: kubernetes
         network: fabric
         address: http://vault.vault.svc:8200
         authPath: prodgov
